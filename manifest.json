@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "repo": "JTZY-org/Firmware",
+  "updated_at": "2026-12-28T14:01:11Z",
+  "latest": {
+    "stable": "v2026.12.28",
+    "beta": "v2026.12.28"
+  },
+  "releases": [
+    {
+      "tag": "v2026.12.28",
+      "channel": "stable",
+      "published_at": "2026-12-28T14:01:11Z",
+      "notes": [
+        "RuAPM 8f29100 (a992352): fix rotation XY adding, add more NAVPID parameters",
+        "RuAPM dedec92 (b168f63): fix flowthreadRT high CPU usage",
+        "RuConfigurator v19 (47fe6e9): mobile WebGL/UI perf, safe-area audit, Prearm detail modal",
+        "H3 OpenWrt: add POSIX /usr/bin/ruapm_watchdog.sh & fix gen-device-serial.sh (hexdump + dynamic mmcblk* CID)"
+      ],
+      "targets": {
+        "rk3566": {
+          "platform_name": "RK3566 Poky",
+          "build_commit": "11df13b",
+          "ota": {
+            "filename": "core-image-base-rk3566-acropi.rootfs-20261228130549.squashfs",
+            "size": 136581120,
+            "sha256": "b031109132677f12244f15aeab6bec39179d26a09a03fabb1a9c0733bf17885a",
+            "md5": "db2f86cab52c0f982773d39b23f6c29e",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/v2026.12.28/core-image-base-rk3566-acropi.rootfs-20261228130549.squashfs"
+          },
+          "full_flash": {
+            "filename": "core-image-base-rk3566-acropi.rootfs-20261228130549.update.img.7z",
+            "size": 144557437,
+            "sha256": "69551225e40148e9995aa29b39848330c0c414a52d3f613b990bf01dafaf37fa",
+            "md5": "0b5fcad266b9b0885aa83df4605c1d2e",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/v2026.12.28/core-image-base-rk3566-acropi.rootfs-20261228130549.update.img.7z"
+          }
+        },
+        "openwrt": {
+          "platform_name": "Allwinner H3 OpenWrt",
+          "build_commit": "140abf49d1",
+          "ota": {
+            "filename": "singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-squashfs-sdcard.img.gz",
+            "size": 42007349,
+            "sha256": "e32684a3e600d0aef87333b6c19b9d4810bbd052f2ec2a2c8d345fdf82507147",
+            "md5": "4e7f272485d4d0d288f41968d2cbb65f",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/v2026.12.28/singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-squashfs-sdcard.img.gz"
+          },
+          "ext4": {
+            "filename": "singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-ext4-sdcard.img.gz",
+            "size": 54151679,
+            "sha256": "93ed1ef9815b6e3e321ea640b9f29d965a8e1788fb1f1701771b55808007ea17",
+            "md5": "b25b70b2d9509211fd864ffb00c97f1d",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/v2026.12.28/singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-ext4-sdcard.img.gz"
+          }
+        }
+      }
+    }
+  ]
+}
