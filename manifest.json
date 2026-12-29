@@ -1,12 +1,47 @@
 {
   "schema": 1,
   "repo": "JTZY-org/Firmware",
-  "updated_at": "2026-12-28T14:08:57Z",
+  "updated_at": "2026-12-29T01:43:52Z",
   "latest": {
-    "stable": "v2026.12.28",
-    "beta": "v2026.12.28"
+    "stable": "v2026.12.29",
+    "beta": "v2026.12.29"
   },
   "releases": [
+    {
+      "tag": "v2026.12.29",
+      "channel": "stable",
+      "published_at": "2026-12-29T01:43:52Z",
+      "notes": [
+        "RuConfigurator v24 (84acfa7): Cloud OTA in-place firmware update support",
+        "RK3566 sysupgrade (0387caa): fix BusyBox v1.37.0 dd incompatibility (Python r+b + fsync + SHA256 readback)",
+        "RK3566 web-upgrade (2e6c3ae + 8198c3b): numpy uint32 WS unmask (~308 MB/s), TCP_NODELAY, 1 MiB chunk, RFC 6455 0x0 fragmentation & size verification",
+        "Includes RuAPM 8f29100 (new NAVPID) + dedec92 (fix flowthreadRT) + H3 ruapm_watchdog.sh & gen-device-serial.sh fix"
+      ],
+      "targets": {
+        "rk3566": {
+          "platform_name": "RK3566 Poky",
+          "build_commit": "8198c3b",
+          "ota": {
+            "filename": "core-image-base-rk3566-acropi.rootfs-20261229014048.update.img.7z",
+            "size": 144563571,
+            "sha256": "b9fe187a455cc08fe6ba9663eacb60816bbf5fbaa45b1a1ece8e22fede5710ae",
+            "md5": "b205dd23450f3ddedf5fc80afa208ae5",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/v2026.12.29/core-image-base-rk3566-acropi.rootfs-20261229014048.update.img.7z"
+          }
+        },
+        "openwrt": {
+          "platform_name": "Allwinner H3 OpenWrt",
+          "build_commit": "93110d06fa",
+          "ota": {
+            "filename": "singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-squashfs-sdcard.img.gz",
+            "size": 42010573,
+            "sha256": "cc9abdcac24d8c49f8d57930d81914967e6fa7c813baa56398b94c2cf3e344cd",
+            "md5": "c35a0d6c3300b5c7eb5d78b0261d1292",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/v2026.12.29/singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-squashfs-sdcard.img.gz"
+          }
+        }
+      }
+    },
     {
       "tag": "v2026.12.28",
       "channel": "stable",
