@@ -1,7 +1,10 @@
 {
   "schema": 1,
   "repo": "JTZY-org/Firmware",
-  "updated_at": "2026-12-29T02:08:11Z",
+  "updated_at": "2026-12-29T02:23:21Z",
+  "cors_proxies": [
+    "https://jtzy-firmware-proxy.kangetsu.workers.dev"
+  ],
   "latest": {
     "stable": "v2026.12.29-r2",
     "beta": "v2026.12.29-r2"
