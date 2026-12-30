@@ -1,15 +1,47 @@
 {
   "schema": 1,
   "repo": "JTZY-org/Firmware",
-  "updated_at": "2026-12-30T08:36:27Z",
+  "updated_at": "2026-12-30T11:20:32Z",
   "cors_proxies": [
     "https://jtzy-firmware-proxy.kangetsu.workers.dev"
   ],
   "latest": {
-    "stable": "v2026.12.30-r2",
+    "stable": "v2026.12.30-r3",
     "beta": "beta-latest"
   },
   "releases": [
+    {
+      "tag": "v2026.12.30-r3",
+      "channel": "stable",
+      "published_at": "2026-12-30T11:20:32Z",
+      "notes": [
+        "Stable release promoting tested beta-latest. Both platforms integrate Ru_APM a95e0bd (RPiSingleAPM fdc3c46 + RaspberryPiRC 49b793a CRSF receiver bind & write-lock protection) and RuConfigurator v30 (55ee46f). RK3566 Poky (dabfc66) includes offline firstboot/sysupgrade OverlayFS marker fixes (.firstboot_wipe/.ota_clean_upper + PATH + sysrq-trigger fallback) and sinffer 3645d19 (CPU2 pin, FIFO 50). H3 OpenWrt (05b806e7f7) includes ESC calibration rc.local trigger fix."
+      ],
+      "targets": {
+        "rk3566": {
+          "platform_name": "RK3566 Poky",
+          "build_commit": "dabfc66",
+          "ota": {
+            "filename": "core-image-base-rk3566-acropi.rootfs-20261230082925.update.img.7z",
+            "size": 144564752,
+            "sha256": "65c3a47010cd2eeaf18b838f889a80a56f17fc512e0449143d1e314b6430b8fb",
+            "md5": "29d2222d4ab6b08f625922f56095a6c8",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/v2026.12.30-r3/core-image-base-rk3566-acropi.rootfs-20261230082925.update.img.7z"
+          }
+        },
+        "openwrt": {
+          "platform_name": "Allwinner H3 OpenWrt",
+          "build_commit": "05b806e7f7",
+          "ota": {
+            "filename": "singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-squashfs-sdcard.img.gz",
+            "size": 42012596,
+            "sha256": "863c4e474d0ce694f84548739a32172aad5d630e2518e774c9747e0c9215a029",
+            "md5": "c9267a6d140291178bb2fb3938de8070",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/v2026.12.30-r3/singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-squashfs-sdcard.img.gz"
+          }
+        }
+      }
+    },
     {
       "tag": "beta-latest",
       "channel": "beta",
