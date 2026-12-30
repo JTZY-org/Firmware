@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repo": "JTZY-org/Firmware",
-  "updated_at": "2026-12-30T01:49:23Z",
+  "updated_at": "2026-12-30T02:55:20Z",
   "cors_proxies": [
     "https://jtzy-firmware-proxy.kangetsu.workers.dev"
   ],
@@ -13,33 +13,33 @@
     {
       "tag": "beta-latest",
       "channel": "beta",
-      "published_at": "2026-12-30T01:49:23Z",
+      "published_at": "2026-12-30T02:55:20Z",
       "notes": [
-        "RK3566 Poky (7fc460b): fix start_sinffer_after_apm.sh to pin sinffer to CPU 2 via python3 os.sched_setaffinity(0,{2}) + os.execv (no BusyBox taskset!)",
-        "Includes RuAPS_GClient 3645d19 (12-13 transport + FlowThread FIFO 50, sinffer 8c307d7b...) + RuConfigurator v29 (bc636bc)",
-        "H3 OpenWrt: unchanged verified image from #418 (v29 + rc.local ESC calibration trigger fix + Ru_ESCCalirator)",
+        "RuConfigurator v30 (55ee46f): purge stale localStorage host overrides, parallel RK3566/OpenWrt platform probe, prevent silent openwrt fallback",
+        "RK3566 Poky (7fc460b+v30): python3 os.sched_setaffinity(0,{2}) CPU 2 sinffer pin (no taskset), sinffer FIFO 50 (8c307d7b...), nginx anti-304, sysupgrade upper cleanup",
+        "H3 OpenWrt (fd1231880e+esccal+v30): rc.local ESC calibration trigger fix (/bin/sh /usr/bin/Ru_Calibrating), Ru_ESCCalirator (7f2966e7...), RuAPM_Cli 8f29100",
         "Rolling beta prerelease (beta-latest); latest.stable remains v2026.12.30-r2"
       ],
       "targets": {
         "rk3566": {
           "platform_name": "RK3566 Poky",
-          "build_commit": "7fc460b",
+          "build_commit": "7fc460b+v30",
           "ota": {
-            "filename": "core-image-base-rk3566-acropi.rootfs-20261230014517.update.img.7z",
-            "size": 144561307,
-            "sha256": "0e8a8c631a02afa137e707f4afdd22540d78cf8336e1bca0d226a4e8c1b9608d",
-            "md5": "4887b39e4474f90033fcd06724522aa5",
-            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/beta-latest/core-image-base-rk3566-acropi.rootfs-20261230014517.update.img.7z"
+            "filename": "core-image-base-rk3566-acropi.rootfs-20261230024702.update.img.7z",
+            "size": 144566459,
+            "sha256": "80105c826f01ba1cc3ce24701ecc1453895fef20a8d6abce53d572efa0c3bb6b",
+            "md5": "9784748c8ea53e47490ee62f3f77d4af",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/beta-latest/core-image-base-rk3566-acropi.rootfs-20261230024702.update.img.7z"
           }
         },
         "openwrt": {
           "platform_name": "Allwinner H3 OpenWrt",
-          "build_commit": "fd1231880e+esccal+v29",
+          "build_commit": "fd1231880e+esccal+v30",
           "ota": {
             "filename": "singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-squashfs-sdcard.img.gz",
-            "size": 42011880,
-            "sha256": "1a70ed214177304665b6a5c99b1eaab5b245bcd0b27b4783e1f7a45a02f3f4fe",
-            "md5": "b0312d9c05cecceb0b56b0b2bf330e94",
+            "size": 42012278,
+            "sha256": "bb2bad36d117062ba59a6ad0c763bc13b0c41b0074ae791e1e07d2a52bbeebf1",
+            "md5": "42a9efd3256da87c48a1b93051496e3a",
             "download_url": "https://github.com/JTZY-org/Firmware/releases/download/beta-latest/singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-squashfs-sdcard.img.gz"
           }
         }
