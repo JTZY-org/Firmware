@@ -1,15 +1,45 @@
 {
   "schema": 1,
   "repo": "JTZY-org/Firmware",
-  "updated_at": "2026-12-30T11:20:32Z",
+  "updated_at": "2027-01-01T15:31:35Z",
   "cors_proxies": [
     "https://jtzy-firmware-proxy.kangetsu.workers.dev"
   ],
   "latest": {
-    "stable": "v2026.12.30-r3",
+    "stable": "v2027.01.01-r1",
     "beta": "beta-latest"
   },
   "releases": [
+    {
+      "tag": "v2027.01.01-r1",
+      "channel": "stable",
+      "published_at": "2027-01-01T15:31:35Z",
+      "notes": [],
+      "targets": {
+        "rk3566": {
+          "platform_name": "RK3566 Poky",
+          "build_commit": "8198c3b",
+          "ota": {
+            "filename": "core-image-base-rk3566-acropi.rootfs-20261230082925.update.img.7z",
+            "size": 144564752,
+            "sha256": "65c3a47010cd2eeaf18b838f889a80a56f17fc512e0449143d1e314b6430b8fb",
+            "md5": "29d2222d4ab6b08f625922f56095a6c8",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/v2027.01.01-r1/core-image-base-rk3566-acropi.rootfs-20261230082925.update.img.7z"
+          }
+        },
+        "openwrt": {
+          "platform_name": "Allwinner H3 OpenWrt",
+          "build_commit": "676955c1f4",
+          "ota": {
+            "filename": "singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-squashfs-sdcard.img.gz",
+            "size": 42017988,
+            "sha256": "ad2313513cc70586db18c62674f907368bc2768fc010964606808393e49657d8",
+            "md5": "c64039026eb67b040b9ddab255a02085",
+            "download_url": "https://github.com/JTZY-org/Firmware/releases/download/v2027.01.01-r1/singleflight-24.10.2-sunxi-cortexa7-friendlyarm_nanopi-neo-air-squashfs-sdcard.img.gz"
+          }
+        }
+      }
+    },
     {
       "tag": "v2026.12.30-r3",
       "channel": "stable",
