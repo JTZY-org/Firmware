@@ -14,11 +14,13 @@
       "tag": "v2027.01.01-r1",
       "channel": "stable",
       "published_at": "2027-01-01T15:31:35Z",
-      "notes": [],
+      "notes": [
+        "Stable release updating H3 OpenWrt (676955c1f4): enable flight controller telemetry broadcast (COM_APMTelCastEnable: true), add uhttpd :81 ubus_cors and /cgi-bin/cgi-upload CORS wrapper for RuConfigurator v30 web/cloud OTA, and integrate H3 libUserApp.so (a55218f). RK3566 Poky (dabfc66) carries over the tested v2026.12.30-r3 stable image (Ru_APM a95e0bd + RuConfigurator v30 55ee46f + sinffer 3645d19)."
+      ],
       "targets": {
         "rk3566": {
           "platform_name": "RK3566 Poky",
-          "build_commit": "8198c3b",
+          "build_commit": "dabfc66",
           "ota": {
             "filename": "core-image-base-rk3566-acropi.rootfs-20261230082925.update.img.7z",
             "size": 144564752,
